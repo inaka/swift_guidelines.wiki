@@ -3,10 +3,11 @@
 In many ways, coding in Swift can be extremely flexible. You can just use it as if it were an alien variant of Objective-C -- with a few gotchas. This is most likely the best way to get the basics of the language under your fingers.
 
 #### Swift and Objective-C
-* Many things are similar in the two languages. [Learn about doing ObjC things the Swift way](Overview_Swift-ObjC_similarities).
+* Many things are similar in the two languages. [Learn about doing ObjC things the Swift way](Overview_SwiftObjC_similarities).
 * The way `nil` is handled is a big difference. [Learn about Optionals](Overview_Optionals).
 * [Enums](Overview_Enums) are much more powerful in Swift.
 * Implementing Swift's built-in [Protocols](Overview_Protocols) add powerful functionality to your [Structs](Overview_Structs) and [Classes](Overview_Classes).
+* [Equality](Overview_SwiftObjC_similarities#equality)
 
 ## Coding Strategies
 
