@@ -16,7 +16,7 @@ The rational behind this is that one's objects should be as lightweight as possi
 
 [Structs](Overview_Structs) will never magically have their underlying data changed from beneath you. **Structs** will never have threading issues. **Structs** are your friends. [Classes](Overview_Classes) are those friends who you're never sure if they will stab you in the back one day.
 
-A **model** stores things. In the ideal world, a **model** is a *value type*. **Controllers** and [View Models](Overview_MVVM) *do* things, and as such should be [Classes](Overview_Classes).
+A **model** stores things. In the ideal world, a **model** is a *value type*. [Controllers](Overview_Controllers) and [View Models](Overview_MVVM) *do* things, and as such should be [Classes](Overview_Classes).
 
 If your item hierarchy depends on subclassing, use [Classes](Overview_Classes). [Structs](Overview_Structs) cannot have any *superclass*.
 
