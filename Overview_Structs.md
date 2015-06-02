@@ -27,4 +27,4 @@ When copying a struct, the copy is just that: a *copy*.
     println(structTest.firstVariable) // 0
     println(secondStructTest.firstVariable) // 2
 
-because `secondStructTest` was declared using `var` instead of `let`, `firstVariable` can be changed. 
+* Note that `structTest.firstVariable`'s value remains **0**, while `secondStructTest.firstVariable` has been changed to **2**
