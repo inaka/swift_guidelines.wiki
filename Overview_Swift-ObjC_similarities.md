@@ -32,3 +32,6 @@ Adding functionality to existing classes or structs (either your own, or those b
     }
 
 Note that in both Objective-C and Swift, these need not be in a separate file, but for extensive changes, should be.
+
+#### Equality
+##### Objective-C
