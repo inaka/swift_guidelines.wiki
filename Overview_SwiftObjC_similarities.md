@@ -33,5 +33,18 @@ Adding functionality to existing classes or structs (either your own, or those b
 
 Note that in both Objective-C and Swift, these need not be in a separate file, but for extensive changes, should be.
 
-#### Equality
+#### <a name="equality">Equality</a>
 ##### Objective-C
+The recommended way of ensuring your object can be determined to be equal to another instance is to override the following:
+
+    - (BOOL)isEqual;
+    - (NSUInteger)hash
+
+Take a look at the [NSHipster article](http://nshipster.com/equality/) for a fuller definition of how to go about doing this.
+
+##### Swift
+In Swift, the `==` operator needs to be declared **at the base scope of the project (that is, outside of the class/struct declaration). `==` can be overridden multiple times, as long as the `lhs` and 'rhs' argument types are unique.
+
+    func ==(lhs: TutorialStruct, rhs: TutorialStruct) -> Bool {
+        return lhs.firstVariable == rhs.firstVariable
+    }
