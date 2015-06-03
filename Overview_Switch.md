@@ -65,8 +65,8 @@ For [Enums](Overview_Enums) with *associated values*, the only way to access tho
 
     let personage = ("Edward Malthus", 55)
     switch personage {
-        case let (name, age):
-            println("Personage is \(name) whose age is \(age)")
+        case let (name, age) where age > 55:
+            println("Personage is \(name) whose age is \(age) who is also older than 55")
         case (let name, let age):
             println("This is another way to get \(name) and \(age)")
         case (_, let age):
