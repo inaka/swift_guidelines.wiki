@@ -72,3 +72,24 @@ For [Enums](Overview_Enums) with *associated values*, the only way to access tho
         case (_, let age):
             println("I couldn't care less about the name, but I know now that their age is \(age)")
     }
+
+> #### Switching on Types
+
+This will allow you to switch for a class or subclass. You can use `is` or `as`:
+
+* `is` just checks the type.
+* `as` checks the type, but also allows you to use the `let` binding.
+
+This would be useful for a func that responds to `@IBAction` or `UITapGestureRecognizer`, for example.
+
+    let selectedView = sender
+    switch selectedView {
+        case is UIButton:
+            println("Selection is a button")
+        case let label as UILabel:
+            println("Selection is a label with this text: \(label.text)")
+        case let tableView as UITableView:
+            println("It's a Table View with \(tableView.numberOfSections()) sections")
+        default:
+            println("Sender is neither a button, a label, or a tableView")
+    }
