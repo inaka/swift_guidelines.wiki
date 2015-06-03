@@ -51,7 +51,7 @@ For [Enums](Overview_Enums) with *associated values*, the only way to access tho
     switch person {
         case ("Fred", let age):
             println("Person is Fred, whose age is \(age) years")
-        case (_, 39)
+        case (_, 39):
             println("Person is 39 years old")
         case (_, 20...29):
             println("Person is in their twenties")
