@@ -76,3 +76,11 @@ The eagle-eyed amongst you notice I didn't have to create an init for the Person
     }
 
 The Playground in this repo has a fuller example with mixed associated values, and shows how to bind them to a `UITableView`.
+
+#### Enums with Associated Values cannot also have their own type
+
+<del>
+<code>enum BadDirection : String {</code><br />
+<code>&nbsp;&nbsp;&nbsp;&nbsp;case North(Direction) = "Bad North"</code><br />
+<code>}</code>
+</del>
