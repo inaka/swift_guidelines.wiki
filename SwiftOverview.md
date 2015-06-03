@@ -8,6 +8,8 @@ In many ways, coding in Swift can be extremely flexible. You can just use it as 
 * [Enums](Overview_Enums) are much more powerful in Swift.
 * Implementing Swift's built-in [Protocols](Overview_Protocols) add powerful functionality to your [Structs](Overview_Structs) and [Classes](Overview_Classes).
 * [Properties](Overview_Properties) -- especially **getters** and **setters**.
+* [switch](Overview_Switch) the `switch` statement provides so much more in Swift.
+* [Tuples](Overview_Tuples) are new to Swift.
 
 #### Interesting links
 * [Good argument for choosing Value Types (structs) over reference types (classes)](https://realm.io/news/andy-matuschak-controlling-complexity/)
