@@ -10,6 +10,7 @@ In many ways, coding in Swift can be extremely flexible. You can just use it as 
 * [Properties](Overview_Properties) -- especially **getters** and **setters**.
 * [switch](Overview_Switch) the `switch` statement provides so much more in Swift.
 * [Tuples](Overview_Tuples) are new to Swift.
+* Interesting article on MVVM using Generics to bind values to UIViews [Bindings, Generics, Swift and MVVM](http://rasic.info/bindings-generics-swift-and-mvvm/)
 
 #### Interesting links
 * [Good argument for choosing Value Types (structs) over reference types (classes)](https://realm.io/news/andy-matuschak-controlling-complexity/)
