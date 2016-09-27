@@ -1,6 +1,6 @@
 Whenever possible and convenient, avoid the usage of boolean flags. Prefer another mechanism to deal with your issue, for instance, a computed variable or a lazy property. Always think of the cost of having to calculate such variable each time it's accessed, sometimes it's just not worth it.
 
-Example
+####Example
 
 A very common scenario: 
 
