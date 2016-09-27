@@ -1,5 +1,3 @@
-#Welcome to the Swift Guidelines wiki!
-
 In the sidebar, on the right, you will find a menu with all the contents. ➡️
 
 ## Contact Us
