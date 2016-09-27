@@ -9,7 +9,7 @@ Here is a list of rules and suggestions to follow:
 * [Access Control](Access-Control)
 * [Acronyms Capitalization](Acronyms-Capitalization)
 * [IBAction Functions](IB-Action-Functions)
-* [NSNotificationCenter Functions](Notification-Center-Functions)
+* [NotificationCenter Functions](NotificationCenter-Functions)
 * [Optionals](Optionals)
 * [Variables Capitalization](Variables-Capitalization)
 
