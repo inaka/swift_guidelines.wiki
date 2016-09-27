@@ -11,7 +11,7 @@ Here are some advices:
     - Time left: `15 seconds`, rather than `0 seconds`.
   - Use `IBInspectable` and `IBDesignable` when you find a proper opportunity. You will find good instructions in [this blogpost](http://nshipster.com/ibinspectable-ibdesignable/).
   - Whenever possible, perform style operations directly in your storyboard and not via code (e.g. `font`, `textColor`, `backgroundColor`, and the like).
-
+  - Design them from left to right (→) and from top to bottom (↓), as [this tweet](https://twitter.com/volbap/status/776830150390448128) states.
 
 ##### Motivation
 
