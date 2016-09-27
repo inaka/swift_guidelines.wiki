@@ -4,7 +4,7 @@ Variables and constants names must be written using:
 - `lowerCamelCase` for non-static constants (i.e. `let`)
 - `PascalCase` for static constants (i.e. `static let`)
 
-⚠️ Be aware of [acronyms](Acronyms-Capitalization).
+> Always be aware of [acronyms](Acronyms-Capitalization).
 
 -
 
