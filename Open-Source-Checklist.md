@@ -24,3 +24,5 @@
 
 #####iOS-Swift Items
 - [ ] 
+
+> For further reference on each item, check out our [iOS open source guidelines](https://github.com/inaka/swift_guidelines/wiki/Open-Source).
