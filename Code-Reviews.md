@@ -4,7 +4,7 @@ Here is a list of rules and suggestions to follow:
 
 #Rules
 #####Mandatory: If a rule is not followed, the pull request should be rejected.
-* [**Code Syntax**](syntax.md) — *Checked by a linter tool (still TBD)*
+* [**Code Syntax**](syntax.md) — *Enforced by linter tool*
 * [**Swift API Design Guidelines**](https://swift.org/documentation/api-design-guidelines/) — *Must be followed*
 * [Access Control](Access-Control)
 * [Acronyms Capitalization](Acronyms-Capitalization)
