@@ -7,9 +7,6 @@
 > Examples of words that are acronyms are:
 - URL, HTTP, SATA, USB, REST, CRUD, etc.
 
-Examples of non-acronyms (these should not be capitalized at all): 
-- id
-
 ##### Example
 Good
 ```swift
