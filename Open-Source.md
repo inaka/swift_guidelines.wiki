@@ -7,11 +7,15 @@
 
 Any iOS open source project must satisfy these items:
 
-> Click [here](Open-Source-Checklist) for the checklist version.
+> Suggestion: Create an issue in your repo, and use the [open source checklist](Open-Source-Checklist) as description.
 
 #####General Items
-- [ ] It has a Github repo
-- [ ] It has a proper Apache2 LICENSE file
+<details><summary>**It has a Github repo**</summary>
+The repo address must match this format: https://github.com/inaka/ProjectName
+</details>
+<details><summary>**It has a proper Apache2 LICENSE file**</summary>
+The repo address must match this format: https://github.com/inaka/ProjectName
+</details>
 - [ ] It has a clear and useful README file
 - [ ] It's documented (with examples)
 - [ ] It's tested
