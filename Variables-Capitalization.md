@@ -1,9 +1,3 @@
-Severity: **Rule**
-
--
-
-##### Description
-
 Variables and constants names must be written using:
 
 - `lowerCamelCase` for variables (i.e. `var`)
