@@ -1,8 +1,8 @@
 Any `@IBAction` function must:
-- Include the sender object in its signature
-- Have its sender object being the specific type (e.g. `UIButton`, `UITapGestureRecognizer`, etc) and not `AnyObject`
-- Have its sender object being non-optional
-- Never be called directly from your code
+- Include the sender object in its signature.
+- Have its sender object being the specific type (e.g. `UIButton`, `UITapGestureRecognizer`, etc) and not `AnyObject`.
+- Have its sender object being non-optional.
+- Never be called directly from your code.
 
 -
 
