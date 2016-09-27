@@ -1,4 +1,4 @@
-Variables must always be defined with an appropriate optionality, following what's described [in this blogpost](http://inaka.net/blog/2015/12/18/dealing-with-optionals-in-view-controllers/).
+Variables must always be defined with an appropriate optionality, following what's described in [this blogpost](http://inaka.net/blog/2015/12/18/dealing-with-optionals-in-view-controllers/).
 
 -
 
