@@ -1,4 +1,4 @@
-On the right, you will find a [sidebar](https://github.com/inaka/swift_guidelines/wiki/_Sidebar) with all the contents ➡️
+On the right, you will find a sidebar with all the contents ➡️
 
 ## Contact Us
 
