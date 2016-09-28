@@ -16,12 +16,12 @@ Fulfill the [open-source](https://github.com/inaka/swift_guidelines/wiki/Open-So
 - [ ] It's hooked to [Travis CI](https://github.com/inaka/swift_guidelines/wiki/Travis-CI-Hook)
 - [ ] It's hooked to [Codecov](https://github.com/inaka/swift_guidelines/wiki/Codecov-Hook)
 
-###Code
+#####Code
 - [ ] Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)
 - [ ] Code is tested
 - [ ] Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)
 
-###Exhibition
+#####Exhibition
 - [ ] There is a blog post about it
 - [ ] It's shared on social networks
 - [ ] It's shared on Reddit
