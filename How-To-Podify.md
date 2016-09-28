@@ -6,7 +6,7 @@
 4. Run in terminal (using `--verbose` if you get errors): 
    1. `pod lib lint`, which checks your project locally.
    2. `pod spec lint`, which checks remotely against git.
-5. Once passed, [trunk](https://guides.cocoapods.org/making/getting-setup-with-trunk), which basically is running:
+5. Once passed, [trunk](https://guides.cocoapods.org/making/getting-setup-with-trunk), which is basically running:
    1. `pod trunk me`
       - if no session registered: 
         - `pod trunk register your@emailaddress.com 'Your Name' --description='your computer description'`
