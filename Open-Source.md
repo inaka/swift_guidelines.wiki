@@ -18,7 +18,10 @@ The repo address must match this format: https://github.com/inaka/ProjectName
 There must be a `LICENSE` file at the root level containing [this](License). Be aware of the copyright's year.
 </details>
 
-- [ ] It has a clear and useful README file
+<details><summary>**It has a clear and useful README file**</summary>
+There must be a `README.md` file at the root level following [these requirements](README).
+</details>
+
 - [ ] It's documented (with examples)
 - [ ] It's tested
 
