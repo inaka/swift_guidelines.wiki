@@ -41,30 +41,30 @@ Follow [these instructions](Codecov-Hook) for further detail.
 
 
 ###Source Code Items
-<details><summary>**Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)**</summary>
+<details><summary>Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)</summary>
 Each exposed API must have a proper markup documentation following [the official guidelines](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/).
 </details>
 
-<details><summary>**Code is tested**</summary>
+<details><summary>Code is tested</summary>
 Aim for both unit tests and UI tests (if they apply), and remember that [100% coverage is a non-goal](https://jeremybytes.blogspot.com.ar/2016/08/code-coverage-should-not-be-goal.html).
 </details>
 
-<details><summary>**Every source file uses the [Apache2 License Header](License-Header)**</summary>
+<details><summary>Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)</summary>
 For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
 </details>
 
-#####Dependency Management
-- [ ] It's available in Cocoapods
-
-#####Exhibition
-<details>
-  <summary>- [ ] There is a blog post about it</summary>
-  whatever bla bla bla
+#####Exhibition Items
+<details><summary>There is a blog post about it</summary>
+Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
-- [ ] It's shared on social networks
-- [ ] It's shared on reddit
-- [ ] It's shared on hacker news with a title like Show HN: description
-- [ ] It has a landing page built in github pages
-
-#####iOS-Swift Items
-- [ ] Files have apache header
+<details><summary>It's shared on social networks</summary>
+Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+<details><summary>It's shared on Reddit</summary>
+Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+</details>
+<details><summary>It's shared on Hacker News</summary>
+Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+</details>
+<details><summary>It has a landing page built in github pages</summary>
+Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+</details>
