@@ -1,3 +1,8 @@
+> This is a template. Everything that's quoted (like this text) are instructions, that shall not be included in the original.
+
+> Copy and paste everything from below. Make sure you do it in [raw mode](https://raw.githubusercontent.com/inaka/swift_guidelines/wiki/README-template) to preserve the links.
+
+
 #The Library Name (or Logo)
 [![Build Status](https://api.travis-ci.org/inaka/Jayme.svg)](https://travis-ci.org/inaka/Jayme) [![Codecov](https://codecov.io/gh/inaka/jayme/branch/master/graph/badge.svg)](https://codecov.io/gh/inaka/jayme) [![Swift](https://img.shields.io/badge/Swift-3.0-orange.svg?style=flat)](https://swift.org/) [![Cocoapods](https://img.shields.io/cocoapods/v/Jayme.svg)](http://cocoadocs.org/docsets/Jayme) [![Twitter](https://img.shields.io/badge/twitter-@inaka-blue.svg?style=flat)](http://twitter.com/inaka)
 
@@ -28,4 +33,4 @@ If you find any **bug**, a **problem** while using this library, or have **sugge
 
 You can also check all of our open-source projects at [inaka.github.io](inaka.github.io).
 
-> Make sure you copy the links as well (see [raw]()), and you change the link that says "open an issue" to point to the current repository.
+> Make sure you change the link that says "open an issue" to point to the current repository.
