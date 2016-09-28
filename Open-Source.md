@@ -14,15 +14,15 @@ Any iOS open source project must satisfy these items:
 The repo address must match this format: https://github.com/inaka/ProjectName
 </details>
 
-<details><summary>It has an [Apache2 LICENSE](https://github.com/inaka/swift_guidelines/License) file</summary>
+<details><summary>It has an [Apache2 LICENSE](https://github.com/inaka/swift_guidelines/wiki/License) file</summary>
 There must be a `LICENSE` file at the root level containing [this](License). Be aware of the copyright's year.
 </details>
 
-<details><summary>It has a clear and useful [README](https://github.com/inaka/swift_guidelines/README-Template) file</summary>
+<details><summary>It has a clear and useful [README](https://github.com/inaka/swift_guidelines/wiki/README-Template) file</summary>
 There must be a `README.md` file at the root level following [this template](README-Template).
 </details>
 
-<details><summary>It's available in [Cocoapods](https://github.com/inaka/swift_guidelines/How-To-Podify)</summary>
+<details><summary>It's available in [Cocoapods](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify)</summary>
 Also, make sure your library's name does not already exist in [cocoapods](https://cocoapods.org/). If so, consider renaming it.
 </details>
 
@@ -31,11 +31,11 @@ Also, make sure your library's name does not already exist in [cocoapods](https:
 The library should be hooked to the **iOS devs** room and the **open-source** public room.
 </details>
 
-<details><summary>It's hooked to [Travis CI](https://github.com/inaka/swift_guidelines/Travis-CI-Hook)</summary>
+<details><summary>It's hooked to [Travis CI](https://github.com/inaka/swift_guidelines/wiki/Travis-CI-Hook)</summary>
 Follow [these instructions](Travis-CI-Hook) for further detail.
 </details>
 
-<details><summary>It's hooked to [Codecov](https://github.com/inaka/swift_guidelines/Codecov-Hook)</summary>
+<details><summary>It's hooked to [Codecov](https://github.com/inaka/swift_guidelines/wiki/Codecov-Hook)</summary>
 Follow [these instructions](Codecov-Hook) for further detail.
 </details>
 
