@@ -9,7 +9,7 @@ Any iOS open source project must satisfy these items:
 
 > Suggestion: Create an issue in your repo, and use the [open source checklist](Open-Source-Checklist) as description.
 
-#####General Items
+###General Items
 <details><summary>**It has a Github repo**</summary>
 The repo address must match this format: https://github.com/inaka/ProjectName
 </details>
@@ -22,8 +22,19 @@ There must be a `LICENSE` file at the root level containing [this](License). Be 
 There must be a `README.md` file at the root level following [this template](README-Template).
 </details>
 
-- [ ] It's documented (with examples)
-- [ ] It's tested
+
+###Swift Items
+<details><summary>**Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)**</summary>
+Each exposed API must have a proper markup documentation following [the official guidelines](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/).
+</details>
+
+<details><summary>**Code is tested**</summary>
+Aim for both unit tests and UI tests (if they apply), and remember that [100% coverage is a non-goal](https://jeremybytes.blogspot.com.ar/2016/08/code-coverage-should-not-be-goal.html).
+</details>
+
+<details><summary>**Every source file uses the [Apache2 License Header](License-Header)**</summary>
+For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
+</details>
 
 #####Configuration Items
 - [ ] It's hooked to the corresponding hipchat rooms
