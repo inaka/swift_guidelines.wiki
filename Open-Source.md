@@ -26,10 +26,14 @@ There must be a `README.md` file at the root level following [this template](REA
 Also, make sure your library's name does not already exist in [cocoapods](https://cocoapods.org/). If so, consider renaming it.
 </details>
 
-#####Continuous Integration Items
-- [ ] It's hooked to the corresponding hipchat rooms
-- [ ] It has continuous integration
-- [ ] It has code coverage integration
+###Continuous Integration Items
+<details><summary>**It's hooked to HipChat rooms**</summary>
+The library should be hooked to the **iOS devs** room and the **open-source** public room.
+</details>
+
+<details><summary>**It's hooked to [Travis CI](https://travis-ci.org/inaka)**</summary>
+Follow [these instructions](Travis-CI-Hook) for further detail.
+</details>
 
 
 ###Source Code Items
