@@ -12,12 +12,12 @@ Any iOS open source project must satisfy these items:
 #####General Items
 <details><summary>**It has a Github repo**</summary>
 The repo address must match this format: https://github.com/inaka/ProjectName
-
 </details>
-<details><summary>**It has a proper Apache2 LICENSE file**</summary>
-The repo address must match this format: https://github.com/inaka/ProjectName
 
+<details><summary>**It has an Apache2 LICENSE file**</summary>
+There must be a `LICENSE` file at the root level containing [this](License). Be aware of the copyright's year.
 </details>
+
 - [ ] It has a clear and useful README file
 - [ ] It's documented (with examples)
 - [ ] It's tested
@@ -43,4 +43,4 @@ The repo address must match this format: https://github.com/inaka/ProjectName
 - [ ] It has a landing page built in github pages
 
 #####iOS-Swift Items
-- [ ] 
+- [ ] Files have apache header
