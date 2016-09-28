@@ -14,12 +14,12 @@ Any iOS open source project must satisfy these items:
 The repo address must match this format: https://github.com/inaka/ProjectName
 </details>
 
-<details><summary>**It has an Apache2 LICENSE file**</summary>
+<details><summary>**It has an [Apache2 LICENSE](License) file**</summary>
 There must be a `LICENSE` file at the root level containing [this](License). Be aware of the copyright's year.
 </details>
 
-<details><summary>**It has a clear and useful README file**</summary>
-There must be a `README.md` file at the root level following [these requirements](README).
+<details><summary>**It has a clear and useful [README](README-Template) file**</summary>
+There must be a `README.md` file at the root level following [this template](README-Template).
 </details>
 
 - [ ] It's documented (with examples)
