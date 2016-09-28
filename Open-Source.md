@@ -22,6 +22,10 @@ There must be a `LICENSE` file at the root level containing [this](License). Be 
 There must be a `README.md` file at the root level following [this template](README-Template).
 </details>
 
+<details><summary>It has a proper [.gitignore](https://github.com/inaka/swift_guidelines/wiki/.gitignore) file</summary>
+Create a `.gitignore` file at the root level (or edit the existent one), and fill it with [this template](https://github.com/inaka/swift_guidelines/wiki/.gitignore) to prevent annoying files from being pushed.
+</details>
+
 <details><summary>It's available in [cocoapods](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify)</summary>
 Also, make sure your library's name does not already exist in [cocoapods](https://cocoapods.org/). If so, consider renaming it.
 </details>
