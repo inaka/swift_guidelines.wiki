@@ -7,6 +7,7 @@ Fulfill the [open-source](https://github.com/inaka/swift_guidelines/wiki/Open-So
 
 #####General
 - [ ] It has a Github repo
+- [ ] It has a proper [.gitignore](https://github.com/inaka/swift_guidelines/wiki/.gitignore) file
 - [ ] It has an [Apache2 LICENSE](https://github.com/inaka/swift_guidelines/wiki/License) file
 - [ ] It has a clear and useful [README](https://github.com/inaka/swift_guidelines/wiki/README-Template) file
 - [ ] It's available in [cocoapods](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify)
