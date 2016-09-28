@@ -1,6 +1,6 @@
 > This is a template. Everything that's quoted (like this text) are instructions, that shall not be included in the original.
 
-> Copy and paste everything from below. Make sure you do it in [raw mode](https://raw.githubusercontent.com/inaka/swift_guidelines/wiki/README-template) to preserve the links.
+> Copy and paste everything from below. Make sure you do it in [raw mode](https://raw.github.com/wiki/inaka/swift_guidelines/README-Template) to preserve the links.
 
 
 #The Library Name (or Logo)
