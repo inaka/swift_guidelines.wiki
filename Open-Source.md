@@ -5,9 +5,9 @@
 
 ##Guidelines
 
-Any iOS open source project must satisfy these items:
+Any Swift open source project must satisfy these items:
 
-> Suggestion: Create an issue in your repo, and use the [open source checklist](Open-Source-Checklist) as description.
+> Suggestion: Create an issue in your repo, and use this [checklist](Open-Source-Checklist) as description.
 
 ###General Items
 <details><summary>It has a Github repo</summary>
