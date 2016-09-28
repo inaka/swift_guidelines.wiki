@@ -1,4 +1,4 @@
-> First of all, make sure you've read our general [open source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md).
+> First of all, make sure you've read [Inaka's open source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md).
 
 ##Current Projects
 - Current iOS open source projects are listed in [this spreadsheet](https://docs.google.com/a/inakanetworks.com/spreadsheets/d/12Dpm92lr0gruvUVkDS3Fz6yja68M7h8oiwDqTH-xwTY/edit?usp=sharing).
