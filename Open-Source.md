@@ -12,9 +12,11 @@ Any iOS open source project must satisfy these items:
 #####General Items
 <details><summary>**It has a Github repo**</summary>
 The repo address must match this format: https://github.com/inaka/ProjectName
+
 </details>
 <details><summary>**It has a proper Apache2 LICENSE file**</summary>
 The repo address must match this format: https://github.com/inaka/ProjectName
+
 </details>
 - [ ] It has a clear and useful README file
 - [ ] It's documented (with examples)
