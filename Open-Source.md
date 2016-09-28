@@ -1,10 +1,11 @@
 > First of all, make sure you've read [Inaka's open source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md).
 
-##Checklist (Full Version)
+##Checklist
+
+
+>💡 This is a detailed version. Use [this reduced checklist](Open-Source-Checklist) for your github issues.
 
 Any Swift open source project must satisfy these items:
-
->💡 Create an issue in your repo, and use [this checklist](Open-Source-Checklist) as description.
 
 ###General Items
 <details><summary>It has a Github repo</summary>
