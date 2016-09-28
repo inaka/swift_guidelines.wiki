@@ -53,7 +53,7 @@ Aim for both unit tests and UI tests (if they apply), and remember that [100% co
 For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
 </details>
 
-#####Exhibition Items
+###Exhibition Items
 <details><summary>There is a blog post about it</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
