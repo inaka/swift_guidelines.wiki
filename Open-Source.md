@@ -1,9 +1,6 @@
 > First of all, make sure you've read [Inaka's open source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md).
 
-##Current Projects
-- Current iOS open source projects are listed in [this spreadsheet](https://docs.google.com/a/inakanetworks.com/spreadsheets/d/12Dpm92lr0gruvUVkDS3Fz6yja68M7h8oiwDqTH-xwTY/edit?usp=sharing).
-
-##Guidelines
+##Checklist (Full Version)
 
 Any Swift open source project must satisfy these items:
 
@@ -77,3 +74,7 @@ Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 <details><summary>It has a landing page built in github pages</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
+
+
+##Current Projects
+- Current iOS open source projects are listed in [this spreadsheet](https://docs.google.com/a/inakanetworks.com/spreadsheets/d/12Dpm92lr0gruvUVkDS3Fz6yja68M7h8oiwDqTH-xwTY/edit?usp=sharing).
