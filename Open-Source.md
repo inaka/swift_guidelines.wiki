@@ -57,14 +57,19 @@ For every `.swift` file in the project, remove the default header, and replace i
 <details><summary>There is a blog post about it</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
+
 <details><summary>It's shared on social networks</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+</details>
+
 <details><summary>It's shared on Reddit</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
+
 <details><summary>It's shared on Hacker News</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
+
 <details><summary>It has a landing page built in github pages</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
