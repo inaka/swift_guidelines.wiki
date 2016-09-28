@@ -1,11 +1,12 @@
 #####*Podifying* an iOS repo:
 
 1. Create the podspec file in your root folder (`/ExampleProject.podspec`) and fill it by using [this template](Podspec-Template) as model.
-2. Create a commit, a pull request and, once merged into master branch, create a git tag with the version number you specified in the `podspec` file.
-3. Run in terminal (using `--verbose` if you get errors): 
+2. Create a `.swift-version` file in your project, that must only contain a value (for instance: `3.0`).
+3. Create a commit, a pull request and, once merged into master branch, create a git tag with the version number you specified in the `podspec` file.
+4. Run in terminal (using `--verbose` if you get errors): 
    1. `pod lib lint`, which checks your project locally.
    2. `pod spec lint`, which checks remotely against git.
-4. Once passed, [trunk](https://guides.cocoapods.org/making/getting-setup-with-trunk), which basically is running:
+5. Once passed, [trunk](https://guides.cocoapods.org/making/getting-setup-with-trunk), which basically is running:
    1. `pod trunk me`
       - if no session registered: 
         - `pod trunk register your@emailaddress.com 'Your Name' --description='your computer description'`
