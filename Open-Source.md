@@ -7,7 +7,7 @@
 
 Any Swift open source project must satisfy these items:
 
-> Suggestion: Create an issue in your repo, and use [this checklist](Open-Source-Checklist) as description.
+>💡 Create an issue in your repo, and use [this checklist](Open-Source-Checklist) as description.
 
 ###General Items
 <details><summary>It has a Github repo</summary>
