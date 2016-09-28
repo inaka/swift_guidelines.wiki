@@ -1,28 +1,29 @@
-#####General Items
+This is a reduced version of the [original checklist](https://github.com/inaka/swift_guidelines/wiki/Open-Source), which includes the same items but less detail, and it's intended to be used in github issues.
+> Copy this content in [raw mode](https://raw.githubusercontent.com/wiki/inaka/swift_guidelines/README-Template.md) to preserve the links.
+
+-
+
+Fulfill the [open-source](https://github.com/inaka/swift_guidelines/wiki/Open-Source) checklist
+
+#####General
 - [ ] It has a Github repo
-- [ ] It has a proper Apache2 LICENSE file
-- [ ] It has a clear and useful README file
-- [ ] It's documented (with examples)
-- [ ] It's tested
+- [ ] It has an [Apache2 LICENSE](https://github.com/inaka/swift_guidelines/wiki/License) file
+- [ ] It has a clear and useful [README](https://github.com/inaka/swift_guidelines/wiki/README-Template) file
+- [ ] It's available in [Cocoapods](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify)
 
-#####Configuration Items
-- [ ] It's hooked to the corresponding hipchat rooms
-- [ ] It has continuous integration
-- [ ] It has code coverage integration
+#####CI
+- [ ] It's hooked to HipChat rooms
+- [ ] It's hooked to [Travis CI](https://github.com/inaka/swift_guidelines/wiki/Travis-CI-Hook)
+- [ ] It's hooked to [Codecov](https://github.com/inaka/swift_guidelines/wiki/Codecov-Hook)
 
-#####Dependency Management
-- [ ] It's available in Cocoapods
-- [ ] It's available in Carthage (TBD)
-- [ ]
+###Code
+- [ ] Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)
+- [ ] Code is tested
+- [ ] Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)
 
-#####Exhibition
+###Exhibition
 - [ ] There is a blog post about it
 - [ ] It's shared on social networks
-- [ ] It's shared on reddit
-- [ ] It's shared on hacker news with a title like Show HN: description
+- [ ] It's shared on Reddit
+- [ ] It's shared on Hacker News
 - [ ] It has a landing page built in github pages
-
-#####iOS-Swift Items
-- [ ] 
-
-> For further reference on each item, check out our [iOS open source guidelines](https://github.com/inaka/swift_guidelines/wiki/Open-Source).
