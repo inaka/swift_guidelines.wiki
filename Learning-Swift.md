@@ -1,5 +1,3 @@
-# Learning Swift
-
 In many ways, coding in Swift can be extremely flexible. You can just use it as if it were an alien variant of Objective-C -- with a few gotchas. This is most likely the best way to get the basics of the language under your fingers.
 
 #### Swift and Objective-C
