@@ -22,8 +22,17 @@ There must be a `LICENSE` file at the root level containing [this](License). Be 
 There must be a `README.md` file at the root level following [this template](README-Template).
 </details>
 
+<details><summary>**It is available in [Cocoapods](How-To-Podify)**</summary>
+Also, make sure your library's name does not already exist in [cocoapods](https://cocoapods.org/). If so, consider renaming it.
+</details>
 
-###Swift Items
+#####Continuous Integration Items
+- [ ] It's hooked to the corresponding hipchat rooms
+- [ ] It has continuous integration
+- [ ] It has code coverage integration
+
+
+###Source Code Items
 <details><summary>**Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)**</summary>
 Each exposed API must have a proper markup documentation following [the official guidelines](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/).
 </details>
@@ -36,15 +45,8 @@ Aim for both unit tests and UI tests (if they apply), and remember that [100% co
 For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
 </details>
 
-#####Configuration Items
-- [ ] It's hooked to the corresponding hipchat rooms
-- [ ] It has continuous integration
-- [ ] It has code coverage integration
-
 #####Dependency Management
 - [ ] It's available in Cocoapods
-- [ ] It's available in Carthage (TBD)
-- [ ]
 
 #####Exhibition
 <details>
