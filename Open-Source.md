@@ -46,6 +46,10 @@ Travis CI provides continuous integration support for free, for public repos. Ha
 Having a code coverage report tool helps maintainers catch parts of the code that aren't covered by tests. Moreover, it gives users a quick report on how much of the code is covered by tests.
 </details>
 
+<details><summary>It's hooked to Hound</summary>
+TBD
+</details>
+
 
 ###Source Code Items
 <details><summary>Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)</summary>
