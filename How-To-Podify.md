@@ -12,4 +12,4 @@
    2. `pod trunk push`
 
 
->🔍  It will take some time for your pod to be available in [cocoapods search page](http://cocoapods.org/).
+>It will take some time for your pod to be available in [cocoapods search page](http://cocoapods.org/) 🔍 .
