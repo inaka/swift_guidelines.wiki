@@ -4,7 +4,7 @@
 
 The following items must be followed for any Swift open source project.
 
-If you're the caretaker of a project, you must ask [@ignaciom](https://github.com/ignaciom) for admin privileges on it.
+If you are the caretaker of a project, you must ask [@ignaciom](https://github.com/ignaciom) for admin privileges on it.
 > 💡 Use [this reduced checklist](Open-Source-Checklist) for your github issues.
 
 ###General Items
