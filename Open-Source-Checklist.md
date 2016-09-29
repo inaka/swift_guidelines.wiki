@@ -3,7 +3,7 @@ This is a reduced version of the [original checklist](https://github.com/inaka/s
 
 -
 
-Fulfill the [open-source](https://github.com/inaka/swift_guidelines/wiki/Open-Source) checklist
+Fulfill the [open-source checklist](https://github.com/inaka/swift_guidelines/wiki/Open-Source#checklist)
 
 #####General
 - [ ] It has a Github repo
