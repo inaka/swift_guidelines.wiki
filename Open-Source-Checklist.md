@@ -10,10 +10,11 @@ Fulfill the [open-source checklist](https://github.com/inaka/swift_guidelines/wi
 - [ ] It has a proper [.gitignore](https://github.com/inaka/swift_guidelines/wiki/.gitignore) file
 - [ ] It has an [Apache2 LICENSE](https://github.com/inaka/swift_guidelines/wiki/License) file
 - [ ] It has a clear and useful [README](https://github.com/inaka/swift_guidelines/wiki/README-Template) file
+- [ ] Its files and folders are [properly organized](https://github.com/inaka/swift_guidelines/wiki/Project-Organization)
 - [ ] It's available in [cocoapods](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify)
 
 #####CI
-- [ ] It's hooked to HipChat rooms
+- [ ] It's hooked to [HipChat rooms](https://github.com/inaka/swift_guidelines/wiki/HipChat-Hook)
 - [ ] It's hooked to [Travis CI](https://github.com/inaka/swift_guidelines/wiki/Travis-CI-Hook)
 - [ ] It's hooked to [Codecov](https://github.com/inaka/swift_guidelines/wiki/Codecov-Hook)
 
@@ -23,8 +24,7 @@ Fulfill the [open-source checklist](https://github.com/inaka/swift_guidelines/wi
 - [ ] Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)
 
 #####Exhibition
-- [ ] There is a blog post about it
+- [ ] There is a [blog post](http://inaka.net) about it
 - [ ] It's shared on social networks
-- [ ] It's shared on Reddit
-- [ ] It's shared on Hacker News
-- [ ] It has a landing page built in github pages
+- [ ] It's shared on [Reddit](https://www.reddit.com/)
+- [ ] It's shared on [Hacker News](https://news.ycombinator.com/)
