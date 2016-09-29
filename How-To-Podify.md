@@ -1,4 +1,4 @@
-#####*Podifying* an iOS repo:
+#####*Podifying* a repo:
 
 1. Create the podspec file in your root folder (`/ExampleProject.podspec`) and fill it by using [this template](Podspec-Template) as model.
 2. Create a `.swift-version` file in your project, that must only contain a value (for instance: `3.0`).
