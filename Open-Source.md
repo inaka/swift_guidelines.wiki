@@ -1,6 +1,6 @@
 >🖐 First of all, **make sure you've read [Inaka's open-source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md)**.
 
-##Checklist
+#Checklist
 
 The following items must be followed for any Swift open source project.
 
@@ -77,5 +77,5 @@ Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
 
-##Current Projects
+#Current Projects
 Current projects are listed in [this spreadsheet](https://docs.google.com/a/inakanetworks.com/spreadsheets/d/12Dpm92lr0gruvUVkDS3Fz6yja68M7h8oiwDqTH-xwTY/edit?usp=sharing).
