@@ -26,7 +26,7 @@ There must be a `README.md` file at the root level whose content must be filled 
 A minimal folders' organization is needed for helping cocoapods fetch only the required files. It also avoids conflicts and helps users find relevant information quickly.
 </details>
 
-<details><summary>It's available in [cocoapods](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify)</summary>
+<details><summary>It's available in [cocoapods](https://github.com/inaka/swift_guidelines/wiki/Cocoapods)</summary>
 Cocoapods is the most popular dependency manager for Swift projects. In order to reach a considerable audience, the library must have cocoapods support. Besides, users will find the library easier to install. First, make sure your library's name does not already exist in [the index](https://cocoapods.org/). If so, consider renaming it.
 </details>
 
