@@ -1,4 +1,4 @@
->🖐 First of all, **make sure you've read the [Inaka's open-source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md)**.
+>🖐 First of all, **make sure you've read [Inaka's open-source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md)**.
 
 #Checklist
 
