@@ -58,7 +58,7 @@ For every `.swift` file in the project, remove the default header, and replace i
 </details>
 
 ###Exhibition Items
-<details><summary>There is a blog post about it</summary>
+<details><summary>There is a [blog post](http://inaka.net/blog/) about it</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
 
@@ -66,18 +66,13 @@ Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
 
-<details><summary>It's shared on Reddit</summary>
+<details><summary>It's shared on [Reddit](https://www.reddit.com/)</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
 
-<details><summary>It's shared on Hacker News</summary>
+<details><summary>It's shared on [Hacker News](https://news.ycombinator.com/)</summary>
 Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
 </details>
-
-<details><summary>It has a landing page built in github pages</summary>
-Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
-</details>
-
 
 ##Current Projects
 Current projects are listed in [this spreadsheet](https://docs.google.com/a/inakanetworks.com/spreadsheets/d/12Dpm92lr0gruvUVkDS3Fz6yja68M7h8oiwDqTH-xwTY/edit?usp=sharing).
