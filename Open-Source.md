@@ -31,8 +31,8 @@ Cocoapods is the most popular dependency manager for Swift projects. In order to
 </details>
 
 ###Continuous Integration Items
-<details><summary>It's hooked to HipChat rooms</summary>
-The library should be hooked to the **iOS devs** room and the **open-source** public room, so that every relevant person is aware of it.
+<details><summary>It's hooked to [HipChat rooms](HipChat-Hook)</summary>
+The library should be hooked to the **iOS devs** room and the **open-source** public room. This way, every relevant person is aware of its changes.
 </details>
 
 <details><summary>It's hooked to [Travis CI](https://github.com/inaka/swift_guidelines/wiki/Travis-CI-Hook)</summary>
