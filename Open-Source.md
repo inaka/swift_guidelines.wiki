@@ -6,7 +6,7 @@ The following items must be satisfied for any Swift open source project.
 
 > 💡 Use [this reduced checklist](Open-Source-Checklist) for your github issues.
 
-> ⚠️ Ask [@ignaciom](https://github.com/ignaciom) for admin privileges on your project.
+> ⚠️ Ask any [ops](https://github.com/orgs/inaka/teams/ops) person for admin privileges on your project.
 
 ###General Items
 <details><summary>It has a Github repo</summary>
@@ -62,19 +62,19 @@ For every `.swift` file in the project, remove the default header, and replace i
 
 ###Exhibition Items
 <details><summary>There is a [blog post](http://inaka.net/blog/) about it</summary>
-Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintainers) for further information.
 </details>
 
 <details><summary>It's shared on social networks</summary>
-Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintainers) for further information.
 </details>
 
 <details><summary>It's shared on [Reddit](https://www.reddit.com/)</summary>
-Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintainers) for further information.
 </details>
 
 <details><summary>It's shared on [Hacker News](https://news.ycombinator.com/)</summary>
-Contact [@Matias-Vera](https://github.com/Matias-Vera) for further information.
+Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintainers) for further information.
 </details>
 
 #Current Projects
