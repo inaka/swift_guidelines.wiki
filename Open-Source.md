@@ -2,7 +2,7 @@
 
 #Checklist
 
-The following items must be followed for any Swift open source project.
+The following items must be satisfied for any Swift open source project.
 
 > 💡 Use [this reduced checklist](Open-Source-Checklist) for your github issues.
 
