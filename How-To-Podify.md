@@ -1,5 +1,3 @@
-#####*Podifying* a repo:
-
 1. Create the podspec file in your root folder (`/ExampleProject.podspec`) and fill it by using [this template](Podspec-Template) as model.
 2. Create a `.swift-version` file in your project, that must only contain a value (for instance: `3.0`).
 3. Create a commit, a pull request and, once merged into master branch, create a git tag with the version number you specified in the `podspec` file.
