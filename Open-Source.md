@@ -33,6 +33,19 @@ A minimal folders' organization is needed for helping cocoapods fetch only the r
 Cocoapods is the most popular dependency manager for Swift projects. In order to reach a considerable audience, the library must have cocoapods support. Besides, users will find the library easier to install. First, make sure your library's name does not already exist in [the index](https://cocoapods.org/). If so, consider renaming it.
 </details>
 
+###Source Code Items
+<details><summary>Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)</summary>
+Each exposed API must have a proper markup documentation following the guidelines from the above link. Why document code? There are lots of articles out there explaining why.
+</details>
+
+<details><summary>Code is tested</summary>
+Aim for both unit tests and UI tests (if they apply), and remember that [100% coverage is a non-goal](https://jeremybytes.blogspot.com.ar/2016/08/code-coverage-should-not-be-goal.html). Why test code? There are lots of articles out there explaining why.
+</details>
+
+<details><summary>Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)</summary>
+For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
+</details>
+
 ###Continuous Integration Items
 <details><summary>It's hooked to HipChat rooms</summary>
 The repo must be hooked to our usual HipChat rooms. Ask those rooms' owners to configure the corresponding webhooks in your repo.
@@ -48,20 +61,6 @@ Having a code coverage report tool helps maintainers catch parts of the code tha
 
 <details><summary>It's hooked to Hound</summary>
 TBD
-</details>
-
-
-###Source Code Items
-<details><summary>Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)</summary>
-Each exposed API must have a proper markup documentation following the guidelines from the above link. Why document code? There are lots of articles out there explaining why.
-</details>
-
-<details><summary>Code is tested</summary>
-Aim for both unit tests and UI tests (if they apply), and remember that [100% coverage is a non-goal](https://jeremybytes.blogspot.com.ar/2016/08/code-coverage-should-not-be-goal.html). Why test code? There are lots of articles out there explaining why.
-</details>
-
-<details><summary>Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)</summary>
-For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
 </details>
 
 ###Exhibition Items
