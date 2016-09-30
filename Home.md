@@ -1,3 +1,6 @@
+## Welcome!
+These are our Swift Guidelines at [Inaka](http://inaka.net/). 
+
 On the right, you will find a sidebar with all the contents ➡️
 
 ## Contact Us
