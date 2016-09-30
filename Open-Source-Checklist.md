@@ -24,7 +24,7 @@ Fulfill the open-source checklist
 - [ ] It's hooked to [Codecov](https://github.com/inaka/swift_guidelines/wiki/Codecov-Hook)
 
 **Exhibition**
-- [ ] There is a [blog post](http://inaka.net) about it
+- [ ] There is a [blog post](http://inaka.net/blog) about it
 - [ ] It's shared on social networks
 - [ ] It's shared on [Reddit](https://www.reddit.com/)
 - [ ] It's shared on [Hacker News](https://news.ycombinator.com/)
