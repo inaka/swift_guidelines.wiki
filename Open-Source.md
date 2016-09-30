@@ -82,4 +82,4 @@ Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintaine
 </details>
 
 #Current Projects
-Current projects are listed in [this spreadsheet](https://docs.google.com/a/inakanetworks.com/spreadsheets/d/12Dpm92lr0gruvUVkDS3Fz6yja68M7h8oiwDqTH-xwTY/edit?usp=sharing).
+Our current open-source projects can be seen [here](https://inaka.github.io).
