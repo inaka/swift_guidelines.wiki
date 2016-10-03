@@ -27,7 +27,6 @@ List of interesting articles and resources, feel free to collaborate.
 - [Swift Optionals, Functional Programming, and You](http://www.mokacoding.com/blog/demistifying-swift-functor/)
 - [What The Heck Is A Monad](http://khanlou.com/2015/09/what-the-heck-is-a-monad/)
 - [Combining Dictionaries in Swift](http://kelan.io/2015/swift-combine-dictionaries/)
-- [Making Friends With Value Types](https://realm.io/news/andy-matuschak-controlling-complexity/) by Andy Matuschak
 
 ####Architecture Patterns
 
