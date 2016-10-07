@@ -16,6 +16,7 @@ Fulfill the open-source checklist
 **Code**
 - [ ] Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)
 - [ ] Code is tested
+- [ ] Code is [linted](https://github.com/inaka/swift_guidelines/wiki/Code-Linting)
 - [ ] Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)
 
 **CI**
