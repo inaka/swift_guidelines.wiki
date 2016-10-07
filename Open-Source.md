@@ -42,6 +42,10 @@ Each exposed API must have a proper markup documentation following the guideline
 Aim for both unit tests and UI tests (if they apply), and remember that [100% coverage is a non-goal](https://jeremybytes.blogspot.com.ar/2016/08/code-coverage-should-not-be-goal.html). Why test code? There are lots of articles out there explaining why.
 </details>
 
+<details><summary>Code is [linted](https://github.com/inaka/swift_guidelines/wiki/Code-Linting)</summary>
+Why linting our code? **CONVENTION:** Defining and sticking with a style guide helps reduce the amount of decisions that developers need to make when writing code, helping to keep their focus on logic, not semantics and formatting. **CONSISTENCY:** When every line of code is written in the same style, the whole codebase becomes easier to read, understand and de-bug. It also helps prevent areas of the codebase from being “owned” by one person's unique style vs. the team. **PROFESSIONALISM:** A clean codebase is a reflection of a cohesive team. It gives the impression of a team working well together towards a common goal, rather than individual developers working independently.
+</details>
+
 <details><summary>Every source file uses the [Apache2 License Header](https://github.com/inaka/swift_guidelines/wiki/License-Header)</summary>
 For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
 </details>
