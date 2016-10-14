@@ -4,7 +4,7 @@
 // <file_name>.swift
 // <project_name>
 //
-// Copyright (c) <year> Inaka - http://inaka.net/
+// Copyright (c) <year> Erlang Solutions, Ltd. - http://erlang-solutions.com/
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
