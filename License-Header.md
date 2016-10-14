@@ -1,4 +1,4 @@
-> Copy and paste this template. **Remember** to replace the three placeholders with actual values.
+> Copy and paste this template.
 
 ```swift
 // <file_name>.swift
@@ -17,3 +17,4 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 ```
+> ☝️ Remember to replace the three placeholders with actual values.
