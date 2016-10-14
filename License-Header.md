@@ -1,4 +1,4 @@
-> Copy and paste this template. *Remember to replace the three placeholders with actual values*.
+> Copy and paste this template. **Remember** to replace the three placeholders with actual values.
 
 ```swift
 // <file_name>.swift
