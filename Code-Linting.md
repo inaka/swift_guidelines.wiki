@@ -17,6 +17,8 @@ disabled_rules:
   - type_name
   - valid_docs
   - variable_name
+exclude:
+  - Pods
 ```
 >⚠️ Make sure there is an *end of line* character at the end of the file.
 
