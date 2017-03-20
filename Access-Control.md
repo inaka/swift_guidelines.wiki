@@ -1,6 +1,6 @@
 Always set the most restrictive [access level](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/AccessControl.html) that is possible for any given entity (variables, classes, structs, protocols, etc).
 
-#####Example
+##### Example
 
 ```swift
 struct User {
@@ -62,7 +62,7 @@ Notice:
   - `savedUser` static variable to get the saved user.
   - That's all you can do with it. Anything else is internal, and not exposed to other classes.
 
--
+---
 
 ##### Motivation
 
