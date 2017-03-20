@@ -42,7 +42,8 @@ let URLForConnections: NSURL
 let baseUrl: NSURL
 // Wrong. You should never see such camel case scenario ('Url').
 ```
--
+
+---
 
 ##### Motivation
 - Consistency.
