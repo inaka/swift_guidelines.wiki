@@ -14,7 +14,7 @@ disabled_rules:
   - variable_name_min_length
 ```
 
--
+---
 
 ##### Notes
 
@@ -23,7 +23,7 @@ disabled_rules:
 - Your pull request will not be approved until you fix all those comments, if there are.
 - Reviewers should not care about syntax; there is the aforementioned automatic process for that.
 
--
+---
 
 ##### Motivation
 
