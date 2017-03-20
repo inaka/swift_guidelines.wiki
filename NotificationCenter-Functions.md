@@ -2,7 +2,7 @@ When assigning a function to a `NotificationCenter`, it must:
 - Include the notification object in its signature.
 - Never be called directly from your code.
 
--
+---
 
 ##### Example
 Good
@@ -23,7 +23,7 @@ func method() {
 NotificationCenter.default.addObserver(self, selector: #selector(method), name: "BadExample", object: nil)
 ```
 
--
+---
 
 ##### Motivation
 - Separation of concerns. You can easily separate out which methods are expected to be called by notification center and which are not.
