@@ -2,8 +2,9 @@ Code reviews are fundamental to software development. Each piece of code should 
 
 Here is a list of rules and suggestions to follow:
 
-#Rules
-#####Mandatory: If a rule is not followed, the pull request must not be approved.
+# Rules
+
+##### Mandatory: If a rule is not followed, the pull request must not be approved.
 * [**Swift API Design Guidelines**](https://swift.org/documentation/api-design-guidelines/) — *Must be followed*
 * [**Code Syntax**](Code-Syntax) — *Enforced by linter tool*
 * [Access Control](Access-Control)
@@ -13,7 +14,8 @@ Here is a list of rules and suggestions to follow:
 * [Optionals](Optionals)
 * [Variables Capitalization](Variables-Capitalization)
 
-#Suggestions
-#####Optional: Suggestions must be considered when writing code, but do not cause a pull request rejection.
+# Suggestions
+
+##### Optional: Suggestions must be considered when writing code, but do not cause a pull request rejection.
 - [Avoid Flags](Avoid-Flags)
 - [Prototype Storyboards](Prototype-Storyboards)
