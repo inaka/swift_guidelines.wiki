@@ -6,7 +6,7 @@ Variables and constants names must be written using:
 
 > Always be aware of [acronyms](Acronyms-Capitalization).
 
--
+---
 
 ##### Example
 Good
@@ -23,7 +23,8 @@ var SelectedUser: User? // NO
 static let maxNumberOfUsersAllowed // NO!
 static let MAX_NUMBER_OF_USERS_ALLOWED // NOOOOOO!!!!!!
 ```
--
+
+---
 
 ##### Motivation
 - Consistency.
