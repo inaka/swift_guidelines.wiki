@@ -1,6 +1,6 @@
 Variables must always be defined with an appropriate optionality, following what's described in [this blogpost](http://inaka.net/blog/2015/12/18/dealing-with-optionals-in-view-controllers/).
 
--
+---
 
 ##### Example
 
@@ -26,7 +26,7 @@ if let label = self.titleLabel {
 // Conceptually wrong. Developer may forget to hook `titleLabel` in Interface Builder and that mistake could easily make it to a production stage without being noticed.
 ```
 
--
+---
 
 ##### Motivation
 
