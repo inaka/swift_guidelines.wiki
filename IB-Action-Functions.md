@@ -4,7 +4,7 @@ Any `@IBAction` function must:
 - Have its sender object being non-optional.
 - Never be called directly from your code.
 
--
+---
 
 ##### Example
 Good
@@ -22,7 +22,8 @@ Bad
     // Inconsistency. Confusion. Not good.
 }
 ```
--
+
+---
 
 ##### More complex example
 Sometimes, there are scenarios where you need to perform the same action when pressing a button than when performing some action that's called from your code. In those cases, however, it's still good to separate concerns and encapsulate your action in a separated method, which will be called from both your `@IBAction` method and from somewhere else in your code.
@@ -64,7 +65,7 @@ private func otherMethod() {
 
 ```
 
--
+---
 
 ##### Motivation
 - Expressivity.
