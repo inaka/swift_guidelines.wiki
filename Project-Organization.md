@@ -4,7 +4,8 @@ Files and folders organization within the project is fundamental to avoid compil
 
 > Make sure you replace it with your project's name.
 
-###Physical Folders (in Finder)
+### Physical Folders (in Finder)
+
 ```shell
 Jayme # root
 ├── Assets
@@ -29,7 +30,8 @@ Jayme # root
 
 ```
 
-###Logical Folders (in Xcode)
+### Logical Folders (in Xcode)
+
 ```shell
 Jayme # root xcodeproj
 ├── Example # must match the physical `Example` folder
