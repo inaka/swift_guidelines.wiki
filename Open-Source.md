@@ -1,6 +1,6 @@
 >🖐 First of all, **make sure you've read [Inaka's open-source guidelines](https://github.com/inaka/guidelines/blob/master/OPEN-SOURCE.md)**.
 
-#Checklist
+# Checklist
 
 The following items must be satisfied for any Swift open source project.
 
@@ -8,7 +8,8 @@ The following items must be satisfied for any Swift open source project.
 
 > ⚠️ Ask any [ops](https://github.com/orgs/inaka/teams/ops) person for admin privileges on your project.
 
-###General Items
+### General Items
+
 <details><summary>It has a Github repo</summary>
 The repo address must match this format: https://github.com/inaka/ProjectName
 </details>
@@ -33,7 +34,8 @@ A minimal folders' organization is needed for helping cocoapods fetch only the r
 Cocoapods is the most popular dependency manager for Swift projects. In order to reach a considerable audience, the library must have cocoapods support. Besides, users will find the library easier to install. First, make sure your library's name does not already exist in [the index](https://cocoapods.org/). If so, consider renaming it.
 </details>
 
-###Source Code Items
+### Source Code Items
+
 <details><summary>Code is [documented](https://developer.apple.com/library/content/documentation/Xcode/Reference/xcode_markup_formatting_ref/)</summary>
 Each exposed API must have a proper markup documentation following the guidelines from the above link. Why document code? There are lots of articles out there explaining why.
 </details>
@@ -50,7 +52,8 @@ Why linting our code? **CONVENTION:** Defining and sticking with a style guide h
 For every `.swift` file in the project, remove the default header, and replace it with the [Apache2 License Header](License-Header).
 </details>
 
-###Continuous Integration Items
+### Continuous Integration Items
+
 <details><summary>It's hooked to HipChat rooms</summary>
 The repo must be hooked to our usual HipChat rooms. Ask those rooms' owners to configure the corresponding webhooks in your repo.
 </details>
@@ -67,7 +70,8 @@ Having a code coverage report tool helps maintainers catch parts of the code tha
 TBD
 </details>
 
-###Exhibition Items
+### Exhibition Items
+
 <details><summary>There is a [blog post](http://inaka.net/blog/) about it</summary>
 Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintainers) for further information.
 </details>
@@ -84,5 +88,6 @@ Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintaine
 Contact any [blog maintainer](https://github.com/orgs/inaka/teams/blog-maintainers) for further information.
 </details>
 
-#Current Projects
+# Current Projects
+
 Our current open-source projects can be seen [here](https://inaka.github.io).
