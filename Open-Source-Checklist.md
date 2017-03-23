@@ -1,7 +1,7 @@
 This is a reduced version of the [original checklist](https://github.com/inaka/swift_guidelines/wiki/Open-Source#checklist), which includes the same items but less detail, and it's intended to be used in github issues.
 > Copy this content in [raw mode](https://raw.githubusercontent.com/wiki/inaka/swift_guidelines/Open-Source-Checklist.md) to preserve the links.
 
--
+---
 
 Fulfill the open-source checklist
 
