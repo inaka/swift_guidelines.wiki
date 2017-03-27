@@ -1,4 +1,4 @@
-### Podify
+## Podify
 
 Follow [these instructions](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify) to podify a repo.
 
