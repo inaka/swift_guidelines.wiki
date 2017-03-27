@@ -2,7 +2,7 @@
 
 Follow [these instructions](https://github.com/inaka/swift_guidelines/wiki/How-To-Podify) to podify a repo.
 
-## Gotchas
+### Gotchas
 
 The following checklist must be fulfilled before publishing your pod:
 - [ ] [Images in README are referenced correctly](https://github.com/inaka/swift_guidelines/wiki/Cocoapods#images-in-readme)
